@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" role="img" aria-labelledby="title">
+<title id="title">College Tech Fest 2026</title>
+<rect width="800" height="360" rx="20" fill="#10254d"/>
+<circle cx="690" cy="75" r="105" fill="#254d88"/>
+<circle cx="45" cy="310" r="100" fill="#254d88"/>
+<rect x="500" y="100" width="240" height="155" rx="12" fill="#e4efff"/>
+<rect x="512" y="112" width="216" height="131" rx="5" fill="#153c71"/>
+<path d="M580 148l-30 28 30 28m80-56 30 28-30 28m-28-64-24 72" fill="none" stroke="#91e5df" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M475 260h290l-25 18H500z" fill="#b2c8e4"/>
+<g font-family="Arial,sans-serif" fill="white">
+<text x="50" y="100" font-size="23" letter-spacing="3">COLLEGE</text>
+<text x="50" y="165" font-size="55" font-weight="bold">TECH FEST</text>
+<text x="50" y="230" font-size="55" font-weight="bold" fill="#91e5df">2026</text>
+<text x="50" y="290" font-size="20">Code · Create · Learn</text>
+</g>
+</svg>
